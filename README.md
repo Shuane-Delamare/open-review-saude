@@ -1,4 +1,4 @@
-#open-review-saude
+# open-review-saude
 
 Plataforma open-source para avaliação anônima e verificada de serviços de saúde (SUS, planos de saúde e particular) — cobrindo consultas, exames e procedimentos.
 
